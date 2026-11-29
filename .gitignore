@@ -1,0 +1,15 @@
+# Build output (Zephyr / west, CMake)
+build/
+build-*/
+twister-out*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
